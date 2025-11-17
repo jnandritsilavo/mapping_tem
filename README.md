@@ -31,7 +31,7 @@ Le script SQL complet est dans `schema.sql`.
 ## 🚀 Installation
 
 ``` bash
-git clone https://github.com/jnandritsilavo/mapping_tem
+git clone https://github.com/jnandritsilavo/mapping_tem.git
 cd mapping_tem
 mysql -u root -p < schema.sql
 ```

@@ -1,44 +1,49 @@
 # mapping_tem
-Mapping TEM est une application destinée à la collecte de points GPS pour recenser les groupes locaux TEM (Fivondronana) à travers l’ensemble des provinces, régions, districts, communes et fokontany.
 
-Elle permet de capturer des coordonnées géographiques précises ainsi que des informations administratives détaillées concernant les groupes locaux TEM.
----
+Mapping TEM is an application for collecting GPS points in order to record the local TEM groups (Fivondronana) across all provinces, regions, districts, communes and fokontany of Madagascar.
 
-## 🎯 Objectif
+It captures precise geographic coordinates together with detailed administrative and organizational information about each local group.
 
-- Localiser précisément chaque groupe local à l'aide du GPS (latitude / longitude / altitude)
-- Enregistrer les informations administratives (province, région, district, commune, fokontany)
-- Associer les informations ecclésiastiques (synode, territoire, groupement, contact)
-- Centraliser toutes les données dans une base MySQL pour analyse et cartographie
+## Goals
 
----
+- Locate each local group precisely with GPS (latitude, longitude, altitude).
+- Record administrative information: province, region, district, commune and fokontany.
+- Associate church information: church, synod, territory, group name and contact.
+- Centralize all data in a MySQL database for analysis and mapping.
 
-## 🗄️ Base de données
+## Repository contents
 
-Base : `mapping_tem`  
-Table principale : `gps_points`
+| File | Description |
+|---|---|
+| `schema.sql` | Complete MySQL schema |
+| `data.xlsx` | Data already available for the project |
+| `dictionnaire_gps_points.xlsx` | Data dictionary of the `gps_points` table (Excel format) |
+| `LICENSE` | Apache License 2.0 |
 
-Champs principaux :
+## Database
 
-- Coordonnées GPS : latitude, longitude, altitude, précision
-- Informations administratives : province, région, district, commune, fokontany
-- Informations ecclésiastiques : church, church_synod, territory, group_name
-- Métadonnées du collecteur
-- Statut de synchronisation
+- Database: `mapping_tem`
+- Main table: `gps_points`
 
-Le script SQL complet est dans `schema.sql`.
+Main fields:
 
-## 🚀 Installation
+- GPS coordinates: latitude, longitude, altitude and accuracy.
+- Administrative information: province, region, district, commune and fokontany.
+- Church information: `church`, `church_synod`, `territory` and `group_name`.
+- Collector metadata.
+- Synchronization status.
 
-``` bash
+## Installation
+
+```bash
 git clone https://github.com/jnandritsilavo/mapping_tem.git
 cd mapping_tem
 mysql -u root -p < schema.sql
 ```
 
-## 📡 Exemple JSON
+## Example record
 
-``` json
+```json
 {
   "point_code": "PNT-0001",
   "latitude": -18.8792,
@@ -48,10 +53,10 @@ mysql -u root -p < schema.sql
 }
 ```
 
-## 🤝 Contribution
+## Contributing
 
-Fork → Branche → Commit → Pull Request
+Fork the repository, create a branch, commit your changes and open a pull request.
 
-## 📝 Licence
+## License
 
-"Tily indray andro, Tily mandraikizay"
+Released under the Apache License 2.0. See [LICENSE](LICENSE).

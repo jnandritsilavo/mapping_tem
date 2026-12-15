@@ -2,7 +2,7 @@ CREATE DATABASE IF NOT EXISTS mapping_tem
   CHARACTER SET utf8mb4
   COLLATE utf8mb4_unicode_ci;
 
-USE gps_collection;
+USE mapping_tem;
 
 CREATE TABLE gps_points (
     id INT UNSIGNED NOT NULL AUTO_INCREMENT,
